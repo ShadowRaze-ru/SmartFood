@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - SmartFood</title>
+    <link rel="icon" type="image/x-icon" href="/assets/icons/fruits.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🍏</span>
+                    <span class="logo-text">SmartFood</span>
+                </a>
+                
+                <!-- Навигация для десктопа -->
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="menu.html" class="nav-link">Меню</a></li>
+                    <li><a href="contacts.html" class="nav-link active">Контакты</a></li>
+                    <li><a href="index.html#order" class="btn btn-order">Заказать</a></li>
+                </ul>
+                
+                <!-- Мобильное меню -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li>Контакты</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Наши контакты</h1>
+            <p class="page-subtitle">Свяжитесь с нами любым удобным способом. Мы всегда рады помочь с выбором меню и ответить на ваши вопросы.</p>
+        </div>
+    </section>
+
+    <!-- Контактная информация -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="contact-title">Адрес</h3>
+                    <p class="contact-text">Москва, ул. Здоровья, 15</p>
+                    <p class="contact-note">Ближайшая станция метро: "Здоровье"</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="contact-title">Телефон</h3>
+                    <p class="contact-text">+7 (999) 123-45-67</p>
+                    <p class="contact-note">Ежедневно с 9:00 до 21:00</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="contact-title">Email</h3>
+                    <p class="contact-text">info@smartfood.ru</p>
+                    <p class="contact-note">Для заказов: order@smartfood.ru</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="contact-title">Часы работы</h3>
+                    <p class="contact-text">Пн-Пт: 9:00 - 21:00</p>
+                    <p class="contact-note">Сб-Вс: 10:00 - 20:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Карта и форма -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Карта расположения</h3>
+                        <p>Здесь будет интерактивная карта с нашим местоположением</p>
+                        <div class="map-address">
+                            <p><strong>Адрес:</strong> Москва, ул. Здоровья, 15</p>
+                            <p><strong>Как добраться:</strong> 5 минут пешком от метро "Здоровье"</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h2 class="form-title">Напишите нам</h2>
+                    <p class="form-subtitle">Заполните форму, и мы свяжемся с вами в течение 2 часов</p>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Имя *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Тема сообщения</label>
+                            <select id="subject" name="subject">
+                                <option value="general">Общий вопрос</option>
+                                <option value="order">Вопрос по заказу</option>
+                                <option value="menu">Консультация по меню</option>
+                                <option value="cooperation">Сотрудничество</option>
+                                <option value="feedback">Отзыв</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">Я соглашаюсь с политикой конфиденциальности и даю согласие на обработку персональных данных</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Часто задаваемые вопросы -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Часто задаваемые вопросы</h2>
+            <p class="section-subtitle">Ответы на самые популярные вопросы</p>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как происходит доставка?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Доставка осуществляется ежедневно с 9:00 до 22:00. Вы можете выбрать удобный интервал времени доставки при оформлении заказа. Все блюда доставляются в специальных термоконтейнерах, которые сохраняют температуру и свежесть продуктов.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Можно ли изменить или отменить заказ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да, вы можете изменить или отменить заказ бесплатно за 6 часов до запланированного времени доставки. Для этого свяжитесь с нами по телефону или через личный кабинет на сайте.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Есть ли у вас вегетарианские и безглютеновые блюда?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да, у нас есть широкий выбор вегетарианских, веганских и безглютеновых блюд. Вы можете отфильтровать их в меню по соответствующим категориям. Все блюда маркируются специальными значками для удобства выбора.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как происходит оплата?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Мы принимаем наличные при получении, банковские карты, а также онлайн-оплату через сайт. Для корпоративных клиентов доступна оплата по счету.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="index.html" class="logo footer-logo">
+                        <span class="logo-icon">🍏</span>
+                        <span class="logo-text">SmartFood</span>
+                    </a>
+                    <p class="footer-description">Здоровое питание с доставкой на дом. Мы заботимся о вашем здоровье и вкусовых предпочтениях.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="menu.html">Меню</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="index.html#how-it-works">Как это работает</a></li>
+                        <li><a href="index.html#order">Заказать</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Категории</h3>
+                    <ul class="footer-links">
+                        <li><a href="menu.html?category=breakfast">Завтраки</a></li>
+                        <li><a href="menu.html?category=lunch">Обеды</a></li>
+                        <li><a href="menu.html?category=dinner">Ужины</a></li>
+                        <li><a href="menu.html?category=vegan">Вегетарианское</a></li>
+                        <li><a href="menu.html?category=lowcarb">Низкоуглеводное</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Здоровья, 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@smartfood.ru</li>
+                        <li><i class="fas fa-clock"></i> Ежедневно 9:00 - 21:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2023 SmartFood. Все права защищены.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

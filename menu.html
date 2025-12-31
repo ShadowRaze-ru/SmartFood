@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - SmartFood</title>
+    <link rel="icon" type="image/x-icon" href="/assets/icons/fruits.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🍏</span>
+                    <span class="logo-text">SmartFood</span>
+                </a>
+                
+                <!-- Навигация для десктопа -->
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="menu.html" class="nav-link active">Меню</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                    <li><a href="index.html#order" class="btn btn-order">Заказать</a></li>
+                </ul>
+                
+                <!-- Мобильное меню -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li>Меню</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Наше меню</h1>
+            <p class="page-subtitle">Выберите блюда, которые подходят именно вам. Все блюда готовятся из свежих органических продуктов.</p>
+        </div>
+    </section>
+
+    <!-- Фильтр товаров -->
+    <section class="menu-filter">
+        <div class="container">
+            <div class="filter-container">
+                <h2 class="filter-title">Фильтр по категориям</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все блюда</button>
+                    <button class="filter-btn" data-filter="breakfast">Завтраки</button>
+                    <button class="filter-btn" data-filter="lunch">Обеды</button>
+                    <button class="filter-btn" data-filter="dinner">Ужины</button>
+                    <button class="filter-btn" data-filter="vegan">Вегетарианские</button>
+                    <button class="filter-btn" data-filter="lowcarb">Низкоуглеводные</button>
+                    <button class="filter-btn" data-filter="salad">Салаты</button>
+                    <button class="filter-btn" data-filter="dessert">Десерты</button>
+                </div>
+                
+                <div class="filter-search">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="search-input" placeholder="Поиск по названию блюда...">
+                    </div>
+                    <div class="sort-options">
+                        <label for="sort-select">Сортировка:</label>
+                        <select id="sort-select">
+                            <option value="default">По умолчанию</option>
+                            <option value="price-asc">По цене (сначала дешевые)</option>
+                            <option value="price-desc">По цене (сначала дорогие)</option>
+                            <option value="name-asc">По названию (А-Я)</option>
+                            <option value="name-desc">По названию (Я-А)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сетка товаров -->
+    <section class="menu-items">
+        <div class="container">
+            <div class="menu-grid" id="menu-grid">
+                <!-- Блюда будут загружены через JavaScript -->
+            </div>
+            
+            <div class="no-results" id="no-results">
+                <i class="fas fa-search"></i>
+                <h3>По вашему запросу ничего не найдено</h3>
+                <p>Попробуйте изменить параметры фильтра или поиска</p>
+                <button class="btn btn-primary" id="reset-filters">Сбросить фильтры</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Информация о доставке -->
+    <section class="delivery-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="info-title">Гибкий график</h3>
+                    <p class="info-text">Вы можете заказать питание на день, неделю или месяц. Легко изменить или отменить заказ.</p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="info-title">Бесплатная доставка</h3>
+                    <p class="info-text">При заказе от 2000 рублей доставка бесплатна. Также доступна подписка с ежедневной доставкой.</p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 class="info-title">Консультация диетолога</h3>
+                    <p class="info-text">При первом заказе вы получаете бесплатную консультацию диетолога для подбора оптимального рациона.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="index.html" class="logo footer-logo">
+                        <span class="logo-icon">🍏</span>
+                        <span class="logo-text">SmartFood</span>
+                    </a>
+                    <p class="footer-description">Здоровое питание с доставкой на дом. Мы заботимся о вашем здоровье и вкусовых предпочтениях.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="menu.html">Меню</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="index.html#how-it-works">Как это работает</a></li>
+                        <li><a href="index.html#order">Заказать</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Категории</h3>
+                    <ul class="footer-links">
+                        <li><a href="menu.html?category=breakfast">Завтраки</a></li>
+                        <li><a href="menu.html?category=lunch">Обеды</a></li>
+                        <li><a href="menu.html?category=dinner">Ужины</a></li>
+                        <li><a href="menu.html?category=vegan">Вегетарианское</a></li>
+                        <li><a href="menu.html?category=lowcarb">Низкоуглеводное</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Здоровья, 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@smartfood.ru</li>
+                        <li><i class="fas fa-clock"></i> Ежедневно 9:00 - 21:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2023 SmartFood. Все права защищены.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

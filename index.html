@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFood - Здоровое питание с доставкой</title>
+    <link rel="icon" type="image/x-icon" href="/assets/icons/fruits.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🍏</span>
+                    <span class="logo-text">SmartFood</span>
+                </a>
+                
+                <!-- Навигация для десктопа -->
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Главная</a></li>
+                    <li><a href="menu.html" class="nav-link">Меню</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                    <li><a href="#order" class="btn btn-order">Заказать</a></li>
+                </ul>
+                
+                <!-- Мобильное меню -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой-секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Здоровое питание с <span class="highlight">доставкой</span> на дом</h1>
+                <p class="hero-subtitle">Попробуйте наши полезные блюда, приготовленные из свежих органических продуктов с учетом ваших диетических потребностей</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-primary">Выбрать меню</a>
+                    <a href="#how-it-works" class="btn btn-secondary">Как это работает</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="assets/images/hero-food.png" alt="Здоровое питание SmartFood" class="hero-img">
+                    <div class="floating-badge healthy">100% органические продукты</div>
+                    <div class="floating-badge delivery">Бесплатная доставка</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают SmartFood</h2>
+            <p class="section-subtitle">Мы заботимся о вашем здоровье и предлагаем лучшее</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="feature-title">Органические продукты</h3>
+                    <p class="feature-description">Все ингредиенты выращены без химических удобрений и пестицидов</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="feature-title">Сбалансированное меню</h3>
+                    <p class="feature-description">Каждое блюдо разработано диетологами для оптимального баланса нутриентов</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-title">Быстрая доставка</h3>
+                    <p class="feature-description">Доставляем еду в удобное для вас время, сохраняя свежесть и температуру</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Для особых потребностей</h3>
+                    <p class="feature-description">Вегетарианские, безглютеновые, низкоуглеводные и другие варианты</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как это работает -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Как это работает</h2>
+            <p class="section-subtitle">Всего 3 простых шага до здорового питания</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Выберите меню</h3>
+                    <p class="step-description">Подберите рацион на день или неделю с учетом ваших предпочтений</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Оформите заказ</h3>
+                    <p class="step-description">Укажите адрес и удобное время доставки</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Наслаждайтесь</h3>
+                    <p class="step-description">Получите готовые блюда и наслаждайтесь здоровой едой без готовки</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные блюда (превью) -->
+    <section class="popular-dishes">
+        <div class="container">
+            <h2 class="section-title">Популярные блюда</h2>
+            <p class="section-subtitle">Попробуйте наши бестселлеры</p>
+            
+            <div class="dishes-grid">
+                <!-- Блюда будут загружены через JavaScript -->
+            </div>
+            
+            <div class="text-center">
+                <a href="menu.html" class="btn btn-primary">Смотреть все меню</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <p class="section-subtitle">Что говорят о нас наши клиенты</p>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Пользуюсь SmartFood уже 3 месяца. За это время улучшилось самочувствие, появилось больше энергии, и даже удалось сбросить 4 кг без усилий!"
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="assets/images/user1.jpg" alt="Анна Петрова" class="author-avatar">
+                        <div class="author-info">
+                            <h4 class="author-name">Анна Петрова</h4>
+                            <p class="author-details">Пользуется 3 месяца</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Как вегетарианцу, мне сложно находить вкусные и сытные блюда. SmartFood решил эту проблему! Теперь у меня всегда есть полезная еда под рукой."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="assets/images/user2.jpg" alt="Максим Иванов" class="author-avatar">
+                        <div class="author-info">
+                            <h4 class="author-name">Максим Иванов</h4>
+                            <p class="author-details">Пользуется 7 месяцев</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Работаю удаленно и постоянно не хватает времени на готовку. Благодаря SmartFood питаюсь правильно и экономлю время для важных дел."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="assets/images/user3.jpg" alt="Елена Смирнова" class="author-avatar">
+                        <div class="author-info">
+                            <h4 class="author-name">Елена Смирнова</h4>
+                            <p class="author-details">Пользуется 5 месяцев</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA секция -->
+    <section class="cta" id="order">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Готовы начать питаться правильно?</h2>
+                <p class="cta-subtitle">Закажите пробный день всего за 999 руб. вместо 1499 руб.</p>
+                <a href="menu.html" class="btn btn-primary btn-large">Попробовать за 999 руб.</a>
+                <p class="cta-note">Предложение ограничено. Первым 50 клиентам.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="index.html" class="logo footer-logo">
+                        <span class="logo-icon">🍏</span>
+                        <span class="logo-text">SmartFood</span>
+                    </a>
+                    <p class="footer-description">Здоровое питание с доставкой на дом. Мы заботимся о вашем здоровье и вкусовых предпочтениях.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="menu.html">Меню</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="#how-it-works">Как это работает</a></li>
+                        <li><a href="#order">Заказать</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Категории</h3>
+                    <ul class="footer-links">
+                        <li><a href="menu.html?category=breakfast">Завтраки</a></li>
+                        <li><a href="menu.html?category=lunch">Обеды</a></li>
+                        <li><a href="menu.html?category=dinner">Ужины</a></li>
+                        <li><a href="menu.html?category=vegan">Вегетарианское</a></li>
+                        <li><a href="menu.html?category=lowcarb">Низкоуглеводное</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Контакты</h3>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Здоровья, 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 999-99-99</li>
+                        <li><i class="fas fa-envelope"></i> info@smartfood.ru</li>
+                        <li><i class="fas fa-clock"></i> Ежедневно-круглосуточно</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2023 SmartFood. Все права защищены.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
